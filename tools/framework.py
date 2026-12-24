@@ -205,7 +205,7 @@ def render_app(app):
 </div>
 </main>
 <footer class="wrap"><p>{app['disclaimer']}</p>
-<p>Data stays in this browser (localStorage) unless you export it. Works fully offline after opening the file. MIT licence — free to use, copy and adapt.</p></footer>
+<p>Data stays in this browser (localStorage) unless you export it. Works fully offline after opening the file. Free to use, copy and adapt.</p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 {HELPERS}

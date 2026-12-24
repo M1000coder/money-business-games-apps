@@ -71,7 +71,7 @@ Open any file directly in a browser; data stays on your device, exportable as JS
 </div>
 <p id="empty" hidden>No app matches your search.</p>
 </main>
-<footer class="wrap"><p>MIT licence. Financial tools are educational estimates with visible hypotheses — not financial advice.
+<footer class="wrap"><p>Financial tools are educational estimates with visible hypotheses — not financial advice.
 Optional free APIs (Frankfurter, Open Library) only run on button press, with manual offline fallback.</p></footer>
 <script>
 const q=document.getElementById("q"),cards=[...document.querySelectorAll(".card")];
@@ -93,7 +93,7 @@ browser, online or offline. No account, no ads, no tracking, no build step.
 
 ## Principles
 
-- **100% free, MIT licence.** Copy, adapt, redistribute.
+- **100% free.** Copy, adapt, redistribute.
 - **Local-first:** data lives in your browser (`localStorage`), exportable and
   re-importable as JSON; results export as CSV. Print-friendly.
 - **No real money, no gambling, no scraping.** Financial tools are educational
@@ -133,7 +133,7 @@ with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8") as f:
 
 licence = """MIT License
 
-Copyright (c) 2026 Wave 4 contributors
+Copyright (c) 2026 M1000coder
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

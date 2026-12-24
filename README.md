@@ -5,7 +5,7 @@ browser, online or offline. No account, no ads, no tracking, no build step.
 
 ## Principles
 
-- **100% free, MIT licence.** Copy, adapt, redistribute.
+- **100% free.** Copy, adapt, redistribute.
 - **Local-first:** data lives in your browser (`localStorage`), exportable and
   re-importable as JSON; results export as CSV. Print-friendly.
 - **No real money, no gambling, no scraping.** Financial tools are educational
